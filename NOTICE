@@ -1,0 +1,9 @@
+Bring Your AI project kits
+Copyright 2026 Bring Your AI
+
+This product includes software developed at Bring Your AI (https://bringyourai.tech).
+
+The kits reference, and do not include, code from other open-source projects. Each kit names its source
+repository, the exact commit it uses and that project's license in kits.json. A project built from a code kit
+keeps the source's LICENSE and adds a NOTICE.md crediting it. Self-hosted app kits run the app's official image
+unmodified, under that app's own license.
